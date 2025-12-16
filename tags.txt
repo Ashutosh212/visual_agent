@@ -1,0 +1,27 @@
+season: winter/summer/monsoon/etc.
+ 
+local_time_bin: morning/noon/evening
+ 
+similar_objects_present: list like vehicles / containers / sheds / circular_pads / berms / towers
+ 
+dominant_landcover: bare_soil/sand / grass / cropland / shrub / forest / urban / water / snow
+ 
+land_texture: flat / mountainous
+ 
+vegetation_density: none / sparse / medium / dense
+ 
+soil_tone: light / medium / dark 
+image_sharpness(wrt object): sharp / slightly_blurry / blurry
+builtup_density: none / sparse / medium / dense
+object_clutter: low / medium / high (can be done using gt)
+military_signature (if relevant): none / possible / likely
+ 
+target_visibility: clear / partial / occluded / not_visible
+target_scale_bin: small / medium / large
+target_background_contrast: low / medium / high
+ 
+  
+"desc": [
+    "Long shadows from small structures suggest low sun elevation.",
+    "No obvious clouds; slight uneven illumination near top-right."
+]
